@@ -61,6 +61,10 @@
   "iw7sroks": {
    "name": "spieler15",
    "createdAt": 1793129527871
+  },
+  "zrh40e4v": {
+   "name": "Spieler 16",
+   "createdAt": 1798046252413
   }
  },
  "results": {},
@@ -69,7 +73,7 @@
   "R3": 7
  },
  "playerIds": [],
- "updatedAt": 1798046234819,
+ "updatedAt": 1798046252413,
  "seed": 3630005379,
  "drawId": null,
  "drawnAt": 1793129701111
