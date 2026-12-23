@@ -1,5 +1,5 @@
 {
- "name": "Dartturnier",
+ "name": "Scherzmarkt Dart Masters 2026",
  "status": "setup",
  "players": {
   "ln9rmisn": {
@@ -69,7 +69,7 @@
   "R3": 7
  },
  "playerIds": [],
- "updatedAt": 1798046218433,
+ "updatedAt": 1798046234819,
  "seed": 3630005379,
  "drawId": null,
  "drawnAt": 1793129701111
